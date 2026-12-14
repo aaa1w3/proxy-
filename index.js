@@ -20,7 +20,4 @@ app.get('/', (req, res) => {
   `);
 });
 
-const port = process.env.PORT || 3000;
-app.listen(port, () => {
-  console.log(`Proxy running on port ${port}`);
-}).on('upgrade', unblocker.onUpgrade);
+module.exports = app;
